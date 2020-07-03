@@ -1,0 +1,12 @@
+## URLSession
+
+This is the Apple code used to do networking in iOS. The central class is URLSession.
+
+![NSURLsession.png](https://github.com/j4n0/networking/raw/master/wiki/NSURLsession.png)
+
+To make a network connection:
+
+1. **Create a session**. It can be a default session, or custom, or custom plus a delegate.
+2. **Configure the session** if you create a custom session. You can do this passing a URLSessionConfiguration object. Once you create a custom session you probably want to reuse it for all network requests in your application, so you should retain it somewhere.
+3. **Perform the request**. Here you either ask for data, or download a file, or upload a file. If you set a delegate before, you will receive callbacks while the request is running. These callbacks let you track the progress, or respond to authentication challenges.
+4. **Manage the session**. This is rare.
