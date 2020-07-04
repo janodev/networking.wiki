@@ -1,4 +1,10 @@
-I want to build an API network client. Usually I start writing how I would like it to look:
+Why build a client instead using Alamofire?
+
+- You learn how to do it
+- You avoid third party dependencies
+- What you build is simple enough that you don’t need more features
+
+So let’s start building one. Usually I start by writing how I would like it to look when finished:
 ```swift
 let client = Client(baseURL: "http://jira.com/")
 client.get("/tasks.json") { result in print(result) }
@@ -28,3 +34,10 @@ Too many parameters so I’ll encapsulate everything on a Resource object.
 There are many HTTP error codes but I only care about a few –actually more than these below, but you get the idea.
 
 ![client5.png](https://github.com/j4n0/networking/raw/master/wiki/client5.png)
+
+That’s basically it. Other things you can do:
+
+- Conform Resource to ExpressibleByStringLiteral, so you can initialize with a string (e.g. "/tasks.json") for a simple case without parameters.
+- Internationalize the errors in case you want to show them to the user
+- Extend URLRequest so it can be build from a Resource
+- Extend Array and Dictionary so they can be encoded to JSON. This is useful if you want to send a JSON body.
