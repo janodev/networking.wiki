@@ -3,6 +3,7 @@ Why build a client instead using Alamofire?
 - You learn how to do it
 - You avoid third party dependencies
 - What you build is simple enough that you don’t need more features
+- It’s not an application big enough that deserves a client built in the most efficient way. If you write something simple, it’s easy to understand for everyone involved, and you can focus your time on adding user visible features.
 
 So let’s start building one. Usually I start by writing how I would like it to look when finished:
 ```swift
