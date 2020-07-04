@@ -37,4 +37,8 @@ let dataTask = session.dataTask(with: request, completionHandler: { (data, respo
 // launch request
 dataTask.resume()
 ```
+Here are the different ways you can create a session:
+
+![URL Session creation](https://github.com/j4n0/networking/raw/master/wiki/urlsession-creation.png)
+
 See [URL Loading System](https://developer.apple.com/documentation/foundation/url_loading_system) for details.
