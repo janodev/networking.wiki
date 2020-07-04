@@ -24,3 +24,7 @@ So far I’m getting a path. In a real scenario I need all this:
 Too many parameters so I’ll encapsulate everything on a Resource object.
 
 ![client4.png](https://github.com/j4n0/networking/raw/master/wiki/client4.png)
+
+There are many HTTP error codes but I only care about a few –actually more than these below, but you get the idea.
+
+![client5.png](https://github.com/j4n0/networking/raw/master/wiki/client5.png)
