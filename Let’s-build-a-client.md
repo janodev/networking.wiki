@@ -43,4 +43,4 @@ That’s basically it. Other things you can do:
 - Extend URLRequest so it can be build from a Resource
 - Extend Array and Dictionary so they can be encoded to JSON. This is useful if you want to send a JSON body.
 - Replace URLSession with a protocol so you can stub it. See [Session stub](https://github.com/j4n0/session).
-- Provide a synchronous interface. This greatly simplifies composing operations without having to write completion closures. As long as you launch asynchronously from the UI, it will remain responsive.
+- Provide a synchronous interface. Adding a semaphore per operation incurs a delay, but greatly simplifies composing operations without having to write completion closures. As long as you launch asynchronously, the UI will remain responsive. 
