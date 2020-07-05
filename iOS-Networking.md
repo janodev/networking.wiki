@@ -41,9 +41,11 @@ Here are the different ways you can create a session:
 
 ![URL Session creation](https://github.com/j4n0/networking/raw/master/wiki/urlsession-creation.png)
 
-If you fancy exploring the hierarchy of classes check the following diagrams:
+This is a simplified URLSession class hierarchy:
 
 ![URL Session](https://github.com/j4n0/networking/raw/master/wiki/URLSession-b.png)
+
+And the rest of classes related to the URL loading system:
 
 ![URL Related](https://github.com/j4n0/networking/raw/master/wiki/URL-related-a.png)
 
