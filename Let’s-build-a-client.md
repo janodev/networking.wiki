@@ -28,10 +28,10 @@ Small digression:
 
 So far I’m GETting a path. In a real scenario I’ll need all this:
 
+- body
 - HTTP method
 - path
 - query parameters
-- body
 
 Too many parameters so I’ll encapsulate everything on a Resource object.
 
