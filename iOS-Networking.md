@@ -43,7 +43,7 @@ Here are the different ways you can create a session:
 
 If you fancy exploring the hierarchy of classes check the following diagrams:
 
-![URL Session](https://github.com/j4n0/networking/raw/master/wiki/URLsession-b.png)
+![URL Session](https://github.com/j4n0/networking/raw/master/wiki/URLSession-b.png)
 
 ![URL Related](https://github.com/j4n0/networking/raw/master/wiki/URL-related-a.png)
 
