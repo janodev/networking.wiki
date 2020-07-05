@@ -1,6 +1,6 @@
 - [Home](https://github.com/j4n0/networking/wiki)
 - [Let’s build a client](https://github.com/j4n0/networking/wiki/Let%E2%80%99s-build-a-client)
-- [Actual design](https://github.com/j4n0/networking/wiki/Actual-design)
+- [Final client design](https://github.com/j4n0/networking/wiki/Actual-design)
 - [iOS Networking](https://github.com/j4n0/networking/wiki/iOS%20Networking)
 
 Elsewhere
