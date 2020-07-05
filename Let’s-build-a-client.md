@@ -5,6 +5,8 @@ Why build a client instead using Alamofire?
 - What you build is simple enough that you don’t need more features
 - It’s not an application big enough that deserves a client built in the most efficient way. If you write something simple, it’s easy to understand for everyone involved, and you can focus your time on adding user visible features.
 
+Creating frameworks is the source of many problems in applications. We create an abstraction and then twist it to handle additional cases, or we lack the time and knowledge to get it right. Then more developers come along, and they need to spend time learning something that was created in the first place to save time. Fortunately, networking in iOS has become simple enough that most cases are handled with very little effort.
+
 So let’s start building one. Usually I start by writing how I would like it to look when finished:
 ```swift
 let client = Client(baseURL: "http://jira.com/")
