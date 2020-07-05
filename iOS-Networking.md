@@ -41,7 +41,7 @@ Here are the different ways you can create a session:
 
 ![URL Session creation](https://github.com/j4n0/networking/raw/master/wiki/urlsession-creation.png)
 
-This is a simplified URLSession class hierarchy:
+This is a simplified version of the URLSession class hierarchy we saw earlier:
 
 ![URL Session](https://github.com/j4n0/networking/raw/master/wiki/URLSession-b.png)
 
@@ -49,4 +49,4 @@ And the rest of classes related to the URL loading system:
 
 ![URL Related](https://github.com/j4n0/networking/raw/master/wiki/URL-related-a.png)
 
-See [URL Loading System](https://developer.apple.com/documentation/foundation/url_loading_system) for details.
+See the documentation of the [URL Loading System](https://developer.apple.com/documentation/foundation/url_loading_system) for details.
