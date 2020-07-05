@@ -19,11 +19,14 @@ I may have to authenticate with a header, so I’ll need to inject a session:
 
 ![client2.png](https://github.com/j4n0/networking/raw/master/wiki/client2.png)
 
-I rather return a Decodable.
+Today all APIs return JSON so I rather return a Decodable.
 
 ![client3.png](https://github.com/j4n0/networking/raw/master/wiki/client3.png)
 
-So far I’m getting a path. In a real scenario I need all this:
+Small digression:
+<blockquote>In the early 2000s the software industry made a living around XML based Web Services. It was heavy and sophisticated but very impractical. Solutions with a heavy cognitive load slow you down and create errors. It’s death by a thousand cuts, but nothing slap you in the face hard enough to notice. Whenever I see a heavy abstraction I remember JSON vs SOAP.</blockquote>
+
+So far I’m GETting a path. In a real scenario I’ll need all this:
 
 - HTTP method
 - path
