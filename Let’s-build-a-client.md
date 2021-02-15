@@ -1,4 +1,4 @@
-Why build a client instead using Alamofire?
+First, why build a client instead using Alamofire?
 
 - You learn how to do it
 - You avoid third party dependencies
