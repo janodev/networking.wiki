@@ -2,7 +2,7 @@
 
 This is the Apple code used to do networking in iOS. The central class is URLSession.
 
-![NSURLsession.png](https://github.com/j4n0/networking/raw/master/wiki/URLsession-a.png)
+![NSURLsession.png](https://github.com/janodev/networking/raw/main/wiki/URLsession-a.png)
 
 To make a network connection:
 
@@ -39,14 +39,14 @@ dataTask.resume()
 ```
 Here are the different ways you can create a session:
 
-![URL Session creation](https://github.com/j4n0/networking/raw/master/wiki/urlsession-creation.png)
+![URL Session creation](https://github.com/janodev/networking/raw/main/wiki/urlsession-creation.png)
 
 This is a simplified version of the URLSession class hierarchy we saw earlier:
 
-![URL Session](https://github.com/j4n0/networking/raw/master/wiki/URLSession-b.png)
+![URL Session](https://github.com/janodev/networking/raw/main/wiki/URLSession-b.png)
 
 And the rest of classes related to the URL loading system:
 
-![URL Related](https://github.com/j4n0/networking/raw/master/wiki/URL-related-a.png)
+![URL Related](https://github.com/janodev/networking/raw/main/wiki/URL-related-a.png)
 
 See the documentation of the [URL Loading System](https://developer.apple.com/documentation/foundation/url_loading_system) for details.
