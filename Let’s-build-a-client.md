@@ -13,15 +13,15 @@ let client = Client(baseURL: "http://jira.com/")
 client.get("/tasks.json") { result in print(result) }
 ```
 
-![client1.png](https://github.com/j4n0/networking/raw/master/wiki/client1.png)
+![client1.png](https://github.com/janodev/networking/raw/main/wiki/client1.png)
 
 I may have to authenticate with a header, so I’ll need to inject a session:
 
-![client2.png](https://github.com/j4n0/networking/raw/master/wiki/client2.png)
+![client2.png](https://github.com/janodev/networking/raw/main/wiki/client2.png)
 
 Today all APIs return JSON so I rather return a Decodable.
 
-![client3.png](https://github.com/j4n0/networking/raw/master/wiki/client3.png)
+![client3.png](https://github.com/janodev/networking/raw/main/wiki/client3.png)
 
 Small digression:
 <blockquote>In the early 2000s the software industry made a living around XML based Web Services. It was heavy and sophisticated but very impractical. Solutions with a heavy cognitive load slow you down and create errors. It’s death by a thousand cuts, but nothing slap you in the face hard enough to notice. Whenever I see a heavy abstraction I remember JSON vs SOAP.</blockquote>
@@ -35,11 +35,11 @@ So far I’m GETting a path. In a real scenario I’ll need all this:
 
 Too many parameters so I’ll encapsulate everything on a Resource object.
 
-![client4.png](https://github.com/j4n0/networking/raw/master/wiki/client4.png)
+![client4.png](https://github.com/janodev/networking/raw/main/wiki/client4.png)
 
 There are many HTTP error codes but I only care about a few –actually more than these below, but you get the idea.
 
-![client5.png](https://github.com/j4n0/networking/raw/master/wiki/client5.png)
+![client5.png](https://github.com/janodev/networking/raw/main/wiki/client5.png)
 
 That’s basically it. Other things you can do:
 
